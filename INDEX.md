@@ -7,6 +7,7 @@ As classificacoes refletem o papel documental e nao conferem autorizacao de exec
 - `01-em-deliberacao/` — Candidatas atuais, propostas, atas e itens em revisao.
 - `02-pareceres-e-auditorias/` — Cedulas, pareceres, adendos e auditorias de alinhamento.
 - `03-historico/` — Revisoes superadas e arquivos historicos.
+- `04-secretaria/` — Registros e despachos administrativos da Secretaria.
 
 ## `00-vigente/` (5)
 

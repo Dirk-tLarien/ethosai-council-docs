@@ -15,3 +15,5 @@
 *.pem
 *.age
 atualizar_espelho.bat
+
+.mirror_state.json
