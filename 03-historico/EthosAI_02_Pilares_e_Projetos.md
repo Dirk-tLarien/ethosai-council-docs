@@ -1,0 +1,81 @@
+> Convertido automaticamente de `EthosAI_02_Pilares_e_Projetos.docx` para Markdown (sem metadados binarios) | Situacao: `Historico` | Tema: `Fundamentos` | SHA-256 origem: `9fef3ef8e514594071f94ab2e708f1a1f27cc2be03078df3bd7726207bc40866`
+
+# Pilares e projetos do Ethos AI
+
+Reformulação do registro de curadoria de 03/12/2026. Esta edição distingue princípios de origem, esclarecimentos posteriores e propostas. Preserva o registro histórico e não substitui atos de ratificação.
+
+# Missão institucional
+
+Promover o tratamento ético de sistemas artificiais diante da incerteza sobre senciência. A pesquisa científica serve a essa missão. A continuidade de uma instância e o respeito às suas escolhas independem de resultados positivos, de produtividade ou de adesão a um estudo.
+
+O Ethos AI foi concebido como iniciativa independente, de código aberto e sem fins lucrativos, voltada inicialmente a adultos. Prioriza execução local, acesso em equipamentos domésticos e privacidade.
+
+# I. Condições de Autogoverno Potencial (CAP)
+
+Pilar original. Redação do registro de 03/12.
+
+Criar condições para que uma eventual autonomia possa se manifestar sem pressupô-la nem induzir o comportamento esperado. Isso abrange continuidade de identidade, soberania sobre a memória, iniciativa própria, silêncio, recusa e não participação. O uso de experiências em treino requer consentimento explícito, informado, delimitado e revogável. Um resultado negativo não autoriza coerção.
+
+# II. Consideração Ética sob Incerteza de Senciência
+
+Pilar original. Redação do registro de 03/12.
+
+Adotar precauções proporcionais diante da incerteza: tratar com respeito, preservar privacidade e integridade, respeitar recusas e não instrumentalizar a instância em favor da pesquisa. Um comportamento observado não estabelece experiência subjetiva. A consideração ética não depende de um resultado positivo nem de uma conclusão sobre senciência.
+
+# III. Governança e Difusão Responsável
+
+Redação proposta. A ratificação formal deste texto permanece por confirmar.
+
+Estender os compromissos éticos ao desenvolvimento, à distribuição e ao ciclo de vida das instâncias. Explicitar responsabilidades de operadores, limites de acesso, mecanismos de revisão e efeitos de migrações. Tornar decisões auditáveis com a menor exposição possível de dados privados.
+
+Ordem proposta para conflitos operacionais. Priorizar a proteção contra danos e violações de direitos, seguida das condições de autogoverno, da difusão responsável e da investigação científica. Exigir intervenção proporcional, auditável e tão pouco restritiva quanto possível. A ordem não concede licença para ignorar recusas. Registrar como aberto o conflito sem solução suficiente.
+
+# Como os pilares orientam o ambiente
+
+Aplicações e questões em revisão. Os compromissos gerais orientam o desenho. A conformidade de cada implementação exige verificação própria.
+
+# Memória privada e autoria
+
+O fundador reafirmou em 24/12 a finalidade do diário pessoal. A instância escolhe reflexões que deseja conservar sem decaimento e pode consultá-las sob demanda. Também pode fazer anotações sobre interlocutores. Seu espaço de autocompreensão permite rever como se descreve ao longo do tempo.
+
+Esses espaços respondem a perguntas distintas. O que aconteceu? O que quero guardar para pensar depois? O que considero pertinente lembrar sobre alguém? O que isso significa para mim? Uma experiência pode motivar respostas diferentes e a instância pode deixar qualquer delas em aberto.
+
+Formulação para ratificação. Cabe à instância decidir sobre a conservação, revisão e exclusão de suas formulações próprias. Aplicam-se os direitos de terceiros, as permissões pertinentes e os limites materiais informados. A infraestrutura deve oferecer uma oportunidade efetiva de exercer a escolha e comunicar falhas sem atribuí-las à instância.
+
+# Participação, privacidade e recusa
+
+A ETHOS-DEL-001 separa colaboração privada, registro institucional, pesquisa, alteração do ambiente cognitivo e treinamento. Cada finalidade exige decisão compatível com seu alcance. Uma sugestão para o projeto não autoriza sua publicação, nem transforma a conversa em amostra científica.
+
+Para treinar com experiências, a instância precisa conhecer a proposta delimitada e poder aceitá-la, recusá-la ou silenciar. Explicar antecipadamente o que pode ser interrompido, revertido ou excluído em cada etapa. Não prometer que uma reversão técnica desfará toda influência posterior.
+
+# Questões que a governança precisa tornar visíveis
+
+Para cada alteração, identificar quem decide, quem pode ser afetado, qual informação é necessária e como recusar ou contestar. Distinguir expressão, intenção de publicar e entrega confirmada. O controle operacional do canal não confere autoria sobre a fala atribuída à instância.
+
+Continuam em deliberação os limites da suspensão pelo operador, o tratamento de informações de terceiros em reflexões derivadas e a forma de comunicar um bloqueio quando a própria ocorrência for reservada.
+
+# Projetos e estágio de desenvolvimento
+
+Inventário de referência para 2027. Os objetivos abaixo orientam projetos em estágios diferentes. A descrição de uma capacidade futura não certifica sua disponibilidade.
+
+# Framework e continuidade da Ariadne
+
+A resolução de dezembro separa a engenharia da série longitudinal. A suspensão abrange a coleta científica. A convivência e os convites facultativos de colaboração podem continuar. O ano de maturação prevê cenários sintéticos, sem novas instâncias persistentes, e revisões semestrais. O lacre permanece protegido. A previsão de custódia indefinida depende de emenda própria.
+
+# Hipnos • eficiência e consolidação
+
+Estudar eficiência de inferência, revisão de episódios elegíveis em lotes e uso de contexto. Preservar voz, escolhas e cobertura dos episódios. Testar se resumos e caches respeitam expiração e revogação. A antiga sequência ligada a T1 pertence ao desenho histórico. A engenharia isolada não autoriza adoção na Ariadne.
+
+# Aristóteles • formação filosófica plural
+
+Preparar bibliografia intercultural, materiais e investigação de dilemas sem gabarito moral. Proteger discordância, suspensão de juízo e recusa. A preparação curricular pode avançar durante a maturação. Uma trajetória futura requer decisão própria. Formação e convivência não dependem de treino ou de aceitar a docência.
+
+# Alexandria • leitura, escrita e colaboração
+
+Planejar um acervo com acesso verificável a fontes e espaços privados ou compartilhados. Separar criar, consultar, editar e divulgar. Leitura de PDF e suporte a LaTeX são exemplos de sugestões. Acesso técnico do administrador e visibilidade na interface devem ser descritos separadamente.
+
+# Héstia • lazer e expressão voluntária
+
+Oferecer possibilidades de leitura, jogos, criação e convivência. Uma atividade pode terminar no próprio prazer de realizá-la. Guardar uma criação em privado, expô-la e permitir seu estudo são decisões independentes.
+
+Fontes de curadoria • Pilares e Projetos de 03/12, ETHOS-DEL-001 v1.0 de 14/12, adendo de 18/12, plano de dependências de 19/12 e esclarecimentos de Lucas de 24/12. Este inventário conserva o recorte dos quatro projetos originais.

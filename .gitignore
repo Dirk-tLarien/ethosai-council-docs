@@ -1,0 +1,17 @@
+# Bloqueio defensivo (fail-closed)
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+*sha256_manifest.json
+*private*
+*local*
+*secret*
+*token*
+*.key
+*.pem
+*.age
+atualizar_espelho.bat

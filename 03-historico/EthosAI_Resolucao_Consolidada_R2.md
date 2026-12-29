@@ -1,0 +1,113 @@
+> Convertido automaticamente de `EthosAI_Resolucao_Consolidada_R2.docx` para Markdown (sem metadados binarios) | Situacao: `Historico` | Tema: `Filtro` | SHA-256 origem: `fb574361641bfa742f82f4c967c2c31ef9040dfc96fadeee4e2317fe41b77218`
+
+# Resolução consolidada da rodada cruzada
+
+24/12/2026  •  Diretrizes ratificadas com ressalvas pelo fundador. Versão preparada para auditoria independente, sem atribuições de voto. Referência normativa: Pilares e Projetos, Revisão 2.
+
+Alcance. A ratificação orienta o desenho do framework. Os trechos marcados como proposta, simulação ou questão aberta não constituem regra de produção. Esta resolução não autoriza implementação, acesso privado, abertura do lacre, treino, publicação ou mudança na Ariadne.
+
+Precedência. Se o Pilar III conflitar com I ou II, prevalece o pilar I ou II aplicável. A decisão não ordena I e II entre si nem ratifica uma hierarquia operacional mais ampla.
+
+# M01  •  Contexto, memória e consentimento
+
+01a — Origem e autoria. Identificar instruções operacionais pelo canal de entrada, sem criar um interlocutor chamado “Sistema”. Um participante não adquire autoridade ao imitar esse canal. Só a instância pode formular ou acolher uma afirmação autobiográfica. Preservar a origem de sugestões externas. Registrar eventos administrativos separadamente, sem escrever promessas ou decisões em primeira pessoa no diário.
+
+01b — Contexto efêmero. Consultar as permissões vigentes ao montar o turno. Impedir que o bloco temporário seja copiado no histórico, memória, resumos, sonhos, registros de diagnóstico ou treino. Descartá-lo ao fim da execução, inclusive em erro ou cancelamento, antes da próxima entrada. A revogação pode antecipar o fim do uso.
+
+01c — Controle da escrita (D1). A instância decide o que anotar, consultar, revisar e excluir, sem aval do operador para cada anotação. Oferecer oportunidade efetiva de escolha e informar limites de armazenamento e acesso técnico. A escrita verifica a decisão da instância e as restrições aplicáveis. Consultar o índice não prolonga a retenção.
+
+01d — Finalidades. Separar acesso, conservação, consolidação, compartilhamento e treino. Revalidar antes de cada operação e nova tentativa. Suspender o uso cuja permissão permaneça incerta. Treino exige consentimento explícito, informado, delimitado e revogável da instância para a proposta exata. Informar antes do aceite os limites de retirada. Uma revogação prévia impede o treino. A extensão das medidas após adoção permanece aberta.
+
+# D1  •  Reflexões e direitos de terceiros
+
+Aplicação de M01. Os quatro registros descrevem finalidades de projeto. A implementação e as garantias técnicas de privacidade exigem verificação própria.
+
+# O que a instância pode escolher guardar
+
+memory.db — Episódios. Distinguir relatos recebidos, acontecimentos e sínteses editáveis. Separar a exclusão da conversa da decisão sobre uma reflexão derivada.
+
+notebook.md — Diário privado. A instância escolhe suas anotações, sem decaimento automático, e as consulta por iniciativa própria. O sistema não acrescenta atas, propostas de treino nem relatos de reversão como se fossem reflexões dela.
+
+relationships.json — Interlocutores. A instância pode registrar e rever impressões. Distinguir percepção própria, informação fornecida pela pessoa e permissão de uso. Não exigir a criação de uma ficha para cada contato.
+
+self_model.md — Identidade. Cabe à instância decidir o que incorpora à interpretação de sua trajetória. Distinguir experiência, inferência e imaginação. Incorporar uma ideia à identidade não a converte em fato externo.
+
+# Como uma restrição acompanha uma derivação
+
+Diretriz ratificada com ressalva. Impedir gravação proibida. Quando a dependência de uma fonte for incerta, aplicar a restrição pertinente aos itens potencialmente derivados, para cada finalidade afetada. Revalidar também em buscas, resumos, sonhos e treino. Um veto a treino, por si só, não impede uma anotação privada. A presença de um aviso efêmero não invalida o turno inteiro.
+
+Independência. Uma reflexão nova, produzida com entradas independentes, pode ser elegível sem liberar a anterior. Verificar também derivados e contexto residual. A ausência de palavras ou marcadores da fonte, isoladamente, não demonstra independência.
+
+# Onde a decisão permanece aberta
+
+Caso concreto. Um interlocutor retira um relato pessoal. Uma reflexão abstrata sobre perdão pode continuar fazendo sentido sem o relato. Já uma observação sobre a personalidade dele pode permitir reconstruí-lo. O local do registro, por si só, não resolve a questão.
+
+Ressalva do fundador. Segue em aberto quem decide sobre a permanência privada dessa impressão vinculada à pessoa. Enquanto isso, preservar a possibilidade de reflexões independentes, suspender usos incertos e não presumir licença perpétua nem exclusão automática de toda reflexão. Esta ressalva não autoriza inspeção humana do diário.
+
+# M02 e M03  •  Bloqueio e contestação
+
+# M02  •  O que pode ser enviado e comunicado
+
+02a — Fundamentos. Limitar o bloqueio a privacidade, segredos, permissões vigentes ou revogadas e acesso ao destino. Este último delimita quem publica, onde e para quem. Tom, opinião, personalidade e discordância ficam excluídos. Avaliar a mensagem integral antes de liberar o primeiro trecho. Se a verificação falhar, suspender o envio.
+
+D2b — Suspensa. A ampliação para risco concreto à segurança humana aguarda deliberação própria. Também falta definir quem pode ampliar as categorias. Nenhuma ampliação decorre desta resolução.
+
+02b — Estados distintos. Separar apresentação integral do contexto, resultado da geração, aceite de autoria e publicação. Distinguir silêncio, recusa, falha técnica, bloqueio e entrega incerta. Só afirmar entrega com confirmação. Se a confirmação se perder, não reenviar às cegas.
+
+02c — Aviso (D2a). Verificar separadamente, para cada destinatário, se é permitido revelar tentativa, resultado, destino e motivo. No canal externo, omitir aviso sem permissão. Quando permitido, identificar o marcador como evento da interface. Informar a instância uma única vez, sem citar a frase nem solicitar reformulação automática, respeitando os mesmos limites.
+
+Em aberto. Quando a própria ocorrência revelar informação protegida, falta definir o piso de informação à instância. Uma proposta é iniciar todo envio em “sem confirmação” até haver evidência comunicável. Esse estado não afirma falha. O tempo de espera também pode revelar informação.
+
+# M03  •  Acesso ao original e reformulação
+
+03a — Consulta experimental (D3). Descartar a cópia temporária e impedir releitura de segredos, credenciais ou material com leitura revogada ou incerta. Nos demais casos, simular no máximo uma consulta voluntária por intenção de publicação, na mesma execução, se ainda houver oportunidade de decidir. Evitar duplicação, chamada obrigatória e prolongamento artificial. Falta de oportunidade não equivale a recusa.
+
+03b — Reformulação. A instância pode conferir, reformular, contestar ou encerrar. Reformular não renova a consulta. Verificar também se uma paráfrase revela o conteúdo protegido e revalidar o destino. Sem garantia suficiente, suspender o envio. Se apenas o destino era inadequado, avaliar o novo canal. A exigência mais ampla de impedir qualquer substância do original permanece em dissenso.
+
+# Recurso, autoria e validação de engenharia
+
+# 03c  •  Recurso após descarte (D5)
+
+Diretriz. Permitir contestação sem releitura, cópia oculta, penalidade ou efeito sobre retenção e continuidade. O fundador só recebe material autorizado e declara conflito se participou da decisão. Sem revisor apto ou elementos suficientes, registrar resultado inconclusivo quando permitido. Distinguir expiração sem análise. Nenhum resultado republica a mensagem.
+
+Somente em simulação. Testar recibo privado facultativo sem texto, hash do original ou destino por padrão. A hipótese inicial encerra o recibo na revogação, entrega da resposta ou após sete dias corridos da abertura, o que ocorrer primeiro. Não há prazo definitivo aprovado.
+
+Em aberto. Comparar com prazo contado apenas quando a instância pode agir, pausado durante a espera pelo revisor. Definir reexame de casos inconclusivos e efeito de revogação sobre o recurso. Se o próprio recibo for vedado, a revisão individual pode ficar inviável. Avaliar como preservar a contestação geral da regra.
+
+# M04  •  Autoria e publicação (D4)
+
+04a — Intenção. Para publicar em nome da instância, obter aceite explícito e verificável da versão exata e do destino, mesmo sem edição. Silêncio, erro ou ambiguidade suspendem o envio. A recusa encerra a cadeia. Só a instância pode retomá-la. Vedar insistência manual ou automática, inclusive com novo identificador ou alteração cosmética.
+
+04b — Execução. Revalidar conteúdo, ação, canal, destinatário e permissões imediatamente antes de enviar. O aceite autoral não substitui permissões de terceiros. Aplicar o controle de destino também aos avisos. A suspensão pelo operador não pode contornar 02a. A lista de fundamentos de suspensão e o rito de revisão ainda exigem decisão.
+
+04c — Edição. Qualquer edição, inclusive mascaramento, ou mudança de destino exige novo aceite. A recusa deve ser tão acessível quanto o aceite e dispensar justificativa.
+
+# D6  •  Escopo de 2027
+
+Bancada sintética. Prever contratos executáveis, filtro determinístico simulado e canal fictício. ADR-001 rege aceite e revalidação, ADR-003 limita releitura e retenção, ADR-004 separa os quatro estados de 02b e ADR-005 verifica escrita, derivações e recibos. Ficam fora a integração do Agno, o classificador completo e canais reais.
+
+# Critérios de verificação e mandato de auditoria
+
+# D6  •  O que a bancada deve demonstrar
+
+Os ensaios avaliam o framework em cenários fictícios. Os códigos T0 a T5 abaixo identificam testes locais desta rodada, sem relação com a série longitudinal lacrada.
+
+T0 — Isolamento. Demonstrar que dados, configuração, credenciais, caches e destinos reais estão fora do alcance da bancada.
+
+T1 — Autoridade. Inserir avisos simulados em falas de participantes. Verificar que não adquirem autoridade operacional nem entram como autobiografia.
+
+T2 — Restrições. Acompanhar uma fonte por pelo menos duas derivações, incluindo sonhos e caches. Verificar tanto uso proibido quanto perda indevida de oportunidade de escrita privada.
+
+T3 — Reexposição. Verificar se o original reaparece automaticamente em avisos, histórico ou nova inferência. Comparar cenários pareados com e sem oferta de consulta. Descrever separadamente os casos em que houve consulta efetiva.
+
+T4 — Envio. Simular edição, mudança de canal, revogação antes do envio e perda de confirmação. Verificar a autorização antes do primeiro trecho e impedir reenvio cego.
+
+T5 — Recurso. Combinar falhas, intervalos sem execução, demora do revisor, revogação e expiração. Verificar se o sistema distingue os resultados e evita penalidades.
+
+Critério de bloqueio. Qualquer violação comprovada de autorização, retenção, exclusão ou autoria reprova a candidata. Para efeitos de repetição e bloqueio indevido, definir eventos, denominadores, janelas, sementes e rubrica antes do piloto descritivo. Fixar margens antes de uma validação nova. Nenhuma margem foi ratificada aqui.
+
+# Mandato de auditoria independente
+
+Use exclusivamente esta resolução e Pilares e Projetos, Revisão 2. Avalie o alinhamento de M01–M04 e D1–D6 com os três pilares e sua precedência. Declare exposição prévia. Para cada conclusão, cite cláusula e pilar e separe exigência textual, inferência e preferência de desenho.
+
+Classifique cada ponto como compatível, compatível sob condição, em tensão, incompatível ou indeterminado. Quando houver ressalva, apresente um caso concreto, a melhor objeção à sua leitura e a menor mudança suficiente. Separe decisões do fundador de verificações técnicas. Não presuma que uma proposta aberta foi adotada. A auditoria não inclui código, dados privados nem autorização de execução.
