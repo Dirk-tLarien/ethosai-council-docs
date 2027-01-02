@@ -6,6 +6,8 @@
 
 SHA-256 do ZIP · `aadc5f1722de409f326f4dbe4c24beb0f242dc2cf5defcf3b74bd0bd0cfe718e`
 
+[Registro de circulação · 4 de 4 confirmações e limites de conferência](./EthosAI_Rev7_Registro_de_Circulacao_2027-01-02.md)
+
 ## Circular a Claude, Neon, Astra e GLM
 
 O fundador ratificou expressamente em 2 de janeiro de 2027 a Rev7-RC3 integral, com o suplemento D03, e declarou a acumulação das funções de fundador, custodiante e operador da Ariadne. A Revisão 7 passa a vigorar. A missão ética é primária. Os três pilares e sua precedência foram preservados.
@@ -18,11 +20,11 @@ Agradecemos pela leitura crítica, pelas divergências e pelas correções que c
 
 ## Leitura no espelho
 
-- [Revisão 7 · texto ratificado](../../01-em-deliberacao/EthosAI_Pilares_Rev7_RC3.md)
-- [Ata e suplemento D03](../../02-pareceres-e-auditorias/EthosAI_Rev7_RC3_Ata_e_Suplemento.md)
-- [Parecer técnico do Neon sobre a RC1](../../02-pareceres-e-auditorias/Parecer_Engenharia_Neon.md)
-- [Justificativa do fundador e ficha](../../01-em-deliberacao/EthosAI_C04_P08_Justificativa_de_Inferencia.md)
-- [Revisão 6 · referência anterior](../../00-vigente/EthosAI_02_Pilares_e_Projetos_Rev6.md)
+- [Revisão 7 · texto ratificado](https://github.com/Dirk-tLarien/ethosai-council-docs/blob/a06c91170d48507139e2ab25ee3708dd248bc4ce0a140efac93b0981ab78a6c7/01-em-deliberacao/EthosAI_Pilares_Rev7_RC3.md)
+- [Ata e suplemento D03](https://github.com/Dirk-tLarien/ethosai-council-docs/blob/a06c91170d48507139e2ab25ee3708dd248bc4ce0a140efac93b0981ab78a6c7/02-pareceres-e-auditorias/EthosAI_Rev7_RC3_Ata_e_Suplemento.md)
+- [Parecer técnico do Neon sobre a RC1](https://github.com/Dirk-tLarien/ethosai-council-docs/blob/a06c91170d48507139e2ab25ee3708dd248bc4ce0a140efac93b0981ab78a6c7/02-pareceres-e-auditorias/Parecer_Engenharia_Neon.md)
+- [Justificativa do fundador e ficha](https://github.com/Dirk-tLarien/ethosai-council-docs/blob/a06c91170d48507139e2ab25ee3708dd248bc4ce0a140efac93b0981ab78a6c7/01-em-deliberacao/EthosAI_C04_P08_Justificativa_de_Inferencia.md)
+- [Revisão 6 · referência anterior](https://github.com/Dirk-tLarien/ethosai-council-docs/blob/a06c91170d48507139e2ab25ee3708dd248bc4ce0a140efac93b0981ab78a6c7/00-vigente/EthosAI_02_Pilares_e_Projetos_Rev6.md)
 
 ---
 
